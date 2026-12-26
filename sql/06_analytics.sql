@@ -209,7 +209,7 @@ WITH order_review AS (
 ),
 delivery AS (
     SELECT o.order_id,
-           EXTRACT(EPOCH FROM (o.delivered_customer_ts - o.estimated_delivery_ts)) / 86400.0 AS delay_days
+           o.delivered_customer_ts::DATE - o.estimated_delivery_ts::DATE AS delay_days
     FROM core.orders o
     WHERE o.order_status = 'delivered'
       AND o.delivered_customer_ts IS NOT NULL
@@ -219,7 +219,7 @@ bucketed AS (
     SELECT d.order_id, r.avg_score,
            CASE
                WHEN delay_days <= -3 THEN '1. Early by 3+ days'
-               WHEN delay_days <=  0 THEN '2. On time (0-3 days early)'
+               WHEN delay_days <=  0 THEN '2. On time (0-2 days early)'
                WHEN delay_days <=  3 THEN '3. Late 1-3 days'
                WHEN delay_days <=  7 THEN '4. Late 4-7 days'
                ELSE                       '5. Late 8+ days'

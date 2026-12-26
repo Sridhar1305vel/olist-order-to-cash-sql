@@ -130,7 +130,7 @@ Integrity guard: the script checks that the reconciliation has exactly one row p
 - The top 3 categories (health_beauty, watches_gifts, bed_bath_table) make 25.9% of revenue.
 - 533 of 2,970 sellers (17.95%) generate 80% of revenue. The largest single seller holds 1.72%.
 - Repeat buying is rare: no observed cohort-month exceeds 1% retention (peak 0.72% at month 1), and the "Loyal repeat" RFM segment is 1.93% of customers (3.71% of spend).
-- Late delivery hurts reviews sharply: the average score is 4.30 for orders delivered 3+ days early and 1.73 for orders 8+ days late. The share of low scores (2 or below) rises from 9.07% to 78.32%. This is an association, not proof of cause.
+- Late delivery hurts reviews sharply: the average score is 4.30 for orders delivered 3+ days early and 1.70 for orders 8+ days late. The share of low scores (2 or below) rises from 9.11% to 79.18%. This is an association, not proof of cause.
 
 **Recommendations** (suggestions based on the findings above)
 1. Prioritise preventing deliveries more than 3 days late, where satisfaction drops most.
@@ -163,3 +163,19 @@ CTEs and window functions (`LAG`, `NTILE`, `RANK`, running totals) | conditional
 `EXPLAIN ANALYZE` and indexing | reproducible setup with Docker | documentation.
 
 Data: Olist Brazilian E-Commerce Public Dataset (Kaggle). Not affiliated with Olist.
+
+## Power BI dashboard
+
+Built on the view in `sql/08_dashboard_view.sql` (run it after `05_reconciliation.sql`).
+
+![Payment exceptions](dashboard/payments.png)
+
+![Delivery and review scores](dashboard/delivery.png)
+
+## Power BI dashboard
+
+Built on the view in `sql/08_dashboard_view.sql` (run it after `05_reconciliation.sql`).
+
+![Payment exceptions](dashboard/payments.png)
+
+![Delivery and review scores](dashboard/delivery.png)
