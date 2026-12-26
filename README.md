@@ -1,4 +1,4 @@
-Headline result: reconciled 99,441 orders (~BRL 15.8M); 98.91% matched, and 767 payments on cancelled or unavailable orders account for about 97% of the BRL 166K exception value. Late deliveries cut average review scores from 4.30 to 1.73.
+Headline result: reconciled 99,441 orders (~BRL 15.8M); 98.91% matched, and 767 payments on cancelled or unavailable orders account for about 97% of the BRL 166K exception value. Average review score is 4.30 for orders 3+ days early and 1.70 for orders 8+ days late.
 
 # Order-to-Cash Reconciliation & Revenue Analytics (PostgreSQL)
 
@@ -172,10 +172,3 @@ Built on the view in `sql/08_dashboard_view.sql` (run it after `05_reconciliatio
 
 ![Delivery and review scores](dashboard/delivery.png)
 
-## Power BI dashboard
-
-Built on the view in `sql/08_dashboard_view.sql` (run it after `05_reconciliation.sql`).
-
-![Payment exceptions](dashboard/payments.png)
-
-![Delivery and review scores](dashboard/delivery.png)
