@@ -1,6 +1,6 @@
 # Proposed control: refunds on cancelled or unavailable orders
 
-**Status:** proposal based on the public Olist dataset. It has not been built, reviewed by stakeholders or tested.
+**Status:** built in SQL and tested on made-up data. Not reviewed or accepted by business users.
 
 ## Problem
 
@@ -51,7 +51,9 @@ flowchart TD
 - Given an exception is open longer than the target time, then it is marked as escalated.
 - The weekly report shows the count, value and age of open exceptions.
 
-## UAT cases (not yet run)
+## Test cases (8 of 8 passed on made-up data)
+
+Run with `sql/10_refund_control_tests.sql`. These are functional tests, not business user acceptance.
 
 | ID | Scenario | Expected result | Requirement |
 |---|---|---|---|
