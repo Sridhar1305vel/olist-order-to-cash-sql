@@ -172,3 +172,12 @@ Built on the view in `sql/08_dashboard_view.sql` (run it after `05_reconciliatio
 
 ![Delivery and review scores](dashboard/delivery.png)
 
+## Tableau dashboard
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/sridhar.velmani/viz/OlistDeliveryandReviews/OlistDeliveryTimingReviewsandOrders)
+
+![Olist delivery timing, reviews and monthly orders](tableau_dashboard.png)
+
+- Orders delivered 3+ days early averaged a 4.30 review score.
+- Orders delivered 8+ days late averaged 1.70.
+- This shows a link between late delivery and low scores; it does not prove the delay caused them.
