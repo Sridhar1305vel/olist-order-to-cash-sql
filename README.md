@@ -44,6 +44,8 @@ checks the pipeline on **synthetic** data (do not publish those results).
 | 5 | `sql/05_reconciliation.sql` | Order-level payment reconciliation + 6 summary reports |
 | 6 | `sql/06_analytics.sql` | Revenue trend, categories, RFM, cohorts, seller Pareto, delivery vs reviews |
 | 7 | `sql/07_performance_tuning.sql` | Before/after `EXPLAIN ANALYZE` with indexes |
+| 9 | `sql/09_refund_control.sql` | Refund exception queue, ageing and weekly report |
+| 10 | `sql/10_refund_control_tests.sql` | 8 functional tests on made-up rows (rolled back) |
 
 ## Data model
 
