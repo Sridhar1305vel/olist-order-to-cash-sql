@@ -181,3 +181,7 @@ Built on the view in `sql/08_dashboard_view.sql` (run it after `05_reconciliatio
 - Orders delivered 3+ days early averaged a 4.30 review score.
 - Orders delivered 8+ days late averaged 1.70.
 - This shows a link between late delivery and low scores; it does not prove the delay caused them.
+
+## Refund control
+
+A SQL control that queues paid orders that were cancelled or unavailable and have no confirmed refund. It passed 8 of 8 functional tests on made-up data. See the [requirements and test cases](docs/payment_control_requirements.md).
